@@ -30,7 +30,7 @@ This is not mandatory, the primary rule is to make it readable as possible to th
 Generally, put constructors and the big 5 at the front, then public > protected > private.
 In each access modifiers, the order is: type definitions, static members and methods, non-static members and methods
 
-1. public enums and classes (consider putting this out of the class.)
+1. public enums, classes and typedefs/usings
 2. (regardless of the access modifiers) constructors, destructor, copy constructor, move constructor, copy assignment, and move assignment
 3. public static members and methods (Creation related methods come first)
 4. public non-static members and methods (Getters and setters come last)
