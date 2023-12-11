@@ -1,5 +1,3 @@
-# Style Guide
-
 ## Rule of 3/5/0
 Every class has to follow the rule of 5 or rule or 0.
 
